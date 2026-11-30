@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Shopify metafield names, not secrets"
+regexes = ['''faq_\d+_(question|answer)(_fr|_en)?''']
